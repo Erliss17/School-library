@@ -1,0 +1,1 @@
+Capture a screenshot of the Dashboard module and save it as dashboard.png.

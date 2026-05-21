@@ -1,0 +1,1 @@
+Capture a screenshot of the Reports module and save it as reports.png.

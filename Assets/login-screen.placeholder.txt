@@ -1,0 +1,1 @@
+Capture a screenshot of the LoginForm and save it as login-screen.png.

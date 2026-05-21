@@ -1,0 +1,1 @@
+Capture a screenshot of the Books module and save it as books.png.
